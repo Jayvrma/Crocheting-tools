@@ -47,8 +47,32 @@ body {
   object-fit: contain;
 }
 
-.navbar-actions {
+.navbar-right {
   margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  padding: 0.25rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+.theme-toggle:hover {
+  background: #b8e6a3;
+}
+.theme-toggle:focus-visible {
+  outline: 2px solid #010B13;
+  outline-offset: 2px;
+}
+.theme-toggle-icon {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
 }
 
 .navbar-links {

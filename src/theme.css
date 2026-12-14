@@ -1,0 +1,155 @@
+/* Night mode. Day mode is the default styling in index.css, pdf-list.css and review.css;
+   these rules only override colors (outside the navbar) when <html data-theme="dark"> is set (see theme.js). */
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+[data-theme='dark'] body {
+  background: #1c1f1c;
+  color: #e4e4e4;
+}
+
+/* The navbar keeps its day colors in both modes */
+[data-theme='dark'] .navbar {
+  color: #222;
+}
+
+/* Buttons on the page (navbar buttons keep their day colors) */
+[data-theme='dark'] .app-shell > :not(.navbar) .btn {
+  background: #3d6336;
+  border-color: #0d0f0d;
+  color: #f1f7ee;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn:hover:not(:disabled) {
+  background: #4a7542;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn:active:not(:disabled) {
+  background: #56854d;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn:focus-visible {
+  outline-color: #cde8c2;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn:disabled {
+  background: #2a2d2a;
+  border-color: #3d413d;
+  color: #6f746f;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn-secondary {
+  background: #2b2f2b;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn-secondary:hover:not(:disabled) {
+  background: #363b36;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn-secondary:active:not(:disabled) {
+  background: #414741;
+}
+[data-theme='dark'] .app-shell > :not(.navbar) .btn-dashed {
+  background: transparent;
+}
+
+[data-theme='dark'] .nav-links a {
+  color: #8ab4f8;
+}
+
+/* View page boxes and row tracker */
+[data-theme='dark'] .Files,
+[data-theme='dark'] .Materials,
+[data-theme='dark'] .Abbreviation,
+[data-theme='dark'] .Rows {
+  border-color: #4a4f4a;
+}
+[data-theme='dark'] .row-tracker-header {
+  background: #1c1f1c;
+  border-bottom-color: #3d413d;
+}
+[data-theme='dark'] .row-tracker-guide {
+  color: #a3a8a3;
+}
+[data-theme='dark'] .row-tracker-guide kbd {
+  background: #2b2f2b;
+  border-color: #5a5f5a;
+}
+[data-theme='dark'] .tracker-row:hover {
+  background: #2b2f2b;
+}
+[data-theme='dark'] .tracker-row .row-range {
+  color: #9ca3af;
+}
+[data-theme='dark'] .tracker-row.row-done {
+  color: #6b7280;
+}
+[data-theme='dark'] .tracker-row.row-current {
+  background: #1e3a5f;
+  outline-color: #60a5fa;
+}
+
+/* PDF list (Files and View pages) */
+[data-theme='dark'] .files-pdf {
+  background: #242824;
+}
+[data-theme='dark'] .files-pdf-placeholder {
+  color: #9ca3af;
+}
+[data-theme='dark'] .files-sidebar {
+  border-left-color: #3d413d;
+}
+[data-theme='dark'] .Files .files-sidebar {
+  border-left: none;
+}
+[data-theme='dark'] .list-group {
+  background: #242824;
+  border-color: #3d413d;
+  scrollbar-color: #4a4f4a transparent;
+}
+[data-theme='dark'] .list-group::-webkit-scrollbar-thumb {
+  background-color: #4a4f4a;
+}
+[data-theme='dark'] .list-group::-webkit-scrollbar-thumb:hover {
+  background-color: #6b7280;
+}
+[data-theme='dark'] .list-group-item:hover {
+  background-color: #2f342f;
+}
+[data-theme='dark'] .list-group-item + .list-group-item {
+  border-top-color: #3d413d;
+}
+[data-theme='dark'] .list-group-item-selected,
+[data-theme='dark'] .list-group-item-selected:hover {
+  background-color: #1e3a5f;
+}
+[data-theme='dark'] .list-group-item-empty:hover {
+  background-color: transparent;
+}
+
+/* Review page */
+[data-theme='dark'] .review-pdf {
+  border-right-color: #3d413d;
+}
+[data-theme='dark'] .review-section h2 {
+  border-bottom-color: #3d413d;
+}
+[data-theme='dark'] .review-empty,
+[data-theme='dark'] .review-hint {
+  color: #9ca3af;
+}
+[data-theme='dark'] .review-badge {
+  background: #14532d;
+  color: #bbf7d0;
+}
+[data-theme='dark'] .review-input {
+  background: #242824;
+  border-color: #4a4f4a;
+}
+[data-theme='dark'] .review-input:focus {
+  outline-color: #1e40af;
+  border-color: #60a5fa;
+}
+[data-theme='dark'] .review-pattern-section {
+  background: #242824;
+  border-color: #3d413d;
+}
+[data-theme='dark'] .review-actions {
+  background: #1c1f1c;
+  border-top-color: #3d413d;
+}

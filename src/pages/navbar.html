@@ -9,5 +9,11 @@
     <a href="#/view">View</a>
     <a href="#/info">Info</a>
   </div>
-  <div class="navbar-actions">{{actions}}</div>
+  <div class="navbar-right">
+    <div class="navbar-actions">{{actions}}</div>
+    <button type="button" id="themeToggle" class="theme-toggle"
+      aria-label="Switch to {{themeNext}} mode" title="Switch to {{themeNext}} mode">
+      <img src="{{themeIcon}}" alt="" class="theme-toggle-icon" />
+    </button>
+  </div>
 </nav>

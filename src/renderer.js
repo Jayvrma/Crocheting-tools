@@ -1,6 +1,7 @@
 import './index.css';
 import './pages/pdf-list.css';
 import './pages/review.css';
+import './theme.css';
 import navbarHtml from './pages/navbar.html?raw';
 import homeHtml from './pages/home.html?raw';
 import filesHtml from './pages/files.html?raw';
@@ -12,6 +13,9 @@ import { fillTemplate } from './template.js';
 import { attachFilesPageEvents, attachUploadPageEvents, renderUploadPage } from './upload.js';
 import { attachReviewPageEvents } from './review.js';
 import { attachViewPageEvents, viewNavbarActions } from './view.js';
+import { attachThemeToggle, initTheme, themeToggleData } from './theme.js';
+
+initTheme();
 
 const app = document.createElement('main');
 app.className = 'app-shell';
@@ -19,7 +23,7 @@ document.body.innerHTML = '';
 document.body.appendChild(app);
 
 // actions fills the navbar's top-right slot for pages that need their own buttons there
-const navbar = (actions = '') => fillTemplate(navbarHtml, { logoSrc, actions });
+const navbar = (actions = '') => fillTemplate(navbarHtml, { logoSrc, actions, ...themeToggleData() });
 
 const routes = {
   '/': () => navbar() + homeHtml,
@@ -41,6 +45,7 @@ const render = () => {
   window.electronAPI.hidePdfView();
 
   app.innerHTML = route();
+  attachThemeToggle();
 
   if (path === '/upload') {
     attachUploadPageEvents();
